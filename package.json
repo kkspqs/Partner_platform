@@ -1,0 +1,24 @@
+{
+  "name": "construction-partner-cabinet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Личный кабинет партнеров строительной компании для просмотра сделок по привязанному параметру.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "init-db": "RESET_DB=1 node scripts/init-db.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "partners",
+    "dashboard",
+    "sqlite",
+    "crm"
+  ],
+  "author": "",
+  "license": "UNLICENSED"
+}
